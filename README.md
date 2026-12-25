@@ -201,6 +201,7 @@ Daftar blog keren dari para pegiat software engineering di Indonesia
 
 ## Y
 
++ [yanstd.dev](https://yanstd.dev) - Portfolio & tulisan teknis Muhammad Dian (YANSTD), indie AI & open-source builder dari Batam (pembuat 9RouterX, Awesome Free AI, dan SuperToken).
 + [yehezgun.com](https://yehezgun.com/) by [Yehezkiel Gunawan](https://x.com/YehezGun)
 
 [Back to top](#navigasi-berdasar-abjad)

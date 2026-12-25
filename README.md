@@ -201,6 +201,7 @@ Daftar blog keren dari para pegiat software engineering di Indonesia
 
 ## Y
 
++ [yanstd.dev](https://yanstd.dev/) by [Muhammad Dian](https://github.com/yanstd888)
 + [yehezgun.com](https://yehezgun.com/) by [Yehezkiel Gunawan](https://x.com/YehezGun)
 
 [Back to top](#navigasi-berdasar-abjad)

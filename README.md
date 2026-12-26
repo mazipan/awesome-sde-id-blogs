@@ -22,6 +22,7 @@ Daftar blog keren dari para pegiat software engineering di Indonesia
 
 ## A
 
++ [admuiux.com](https://admuiux.com/blog) by [Adam Mudianto](https://github.com/mudiadamz)
 + [agustinusnathaniel.com](https://agustinusnathaniel.com/) by [Agustinus Nathaniel](https://github.com/agustinusnathaniel)
 + [ahmadrosid.com](https://ahmadrosid.com/) by [Ahmad Rosid](https://github.com/ahmadrosid)
 
